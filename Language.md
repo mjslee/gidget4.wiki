@@ -1,6 +1,7 @@
 ## Initial Research
 
-Gidget 4 should support ECMAScript 6, Python 3.x, and a custom "Gidget" language.
+Gidget 4 should support ECMAScript 6, Python 3.x, and a custom "Gidget" language.  
+Languages should be supported inside of the client's browser rather than on a server.
 
 ### ECMAScript
 **Contenders:**
