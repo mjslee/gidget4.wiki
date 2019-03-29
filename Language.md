@@ -22,8 +22,8 @@ Languages should be supported inside of the client's browser rather than on a se
     - Seemingly stuck at Python 2.6, although basic Python 3.x syntax is compatible
     - No interactive debugger, no step debugging
   * [Brython](https://brython.info/), developed to replace JavaScript
-    * [Built-in debugging](https://www.brython.info/static_doc/en/test.html)
     + Python 3
+    - [Built-in debugging](https://www.brython.info/static_doc/en/test.html) (Won't work for our use case)
     - Very slow
 
 
