@@ -2,7 +2,7 @@ The Gidget game itself consists of four separate pieces:
 - Each **Gidget Object** provides its own game logic.
 - The **Gidget Engine** provides core functionality for objects.
 - The **Gidget Interface** is a graphical representation of the engine's state.
-- The **Gidget Game** connects the engine and [stepper](#).
+- The **Gidget Game** connects the engine, goals, and [stepper](#).
 
 ## Gidget Object
 Gidget Objects provide their own game logic through the use of [custom
