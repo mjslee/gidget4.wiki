@@ -13,16 +13,17 @@ objects](#) and [mixins](#).
 - `@/assets/gidget/game/objects/*.js`
 - `@/assets/gidget/game/mixins/*.js`
 
-##### Mixins
-[How to create a mixin.](#)
-
 ##### Custom Objects
 [How to create a custom object.](#)
+
+##### Mixins
+[How to create a mixin.](#)
 
 
 ## Gidget Engine
 The engine is the object store and provides useful functionality for objects to
-use. The engine handles: movement pathing, adding objects, removing objects, moving objects, objects saying messages, and collision detection.
+use. The engine handles: movement pathing, adding objects, removing objects,
+moving objects, objects saying messages, and collision detection.
 
 #### Files
 - [`@/assets/gidget/game/gidget-world.js`](https://github.com/mjslee/gidget4/blob/game/frontend/assets/gidget/game/gidget-world.js)
