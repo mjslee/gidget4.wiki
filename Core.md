@@ -22,7 +22,7 @@ objects](#) and [mixins](#).
 
 ## Gidget Engine
 The engine is the object store and provides useful functionality for objects to
-use.
+use. The engine handles: movement pathing, adding objects, removing objects, moving objects, objects saying messages, and collision detection.
 
 #### Files
 - [`@/assets/gidget/game/gidget-world.js`](https://github.com/mjslee/gidget4/blob/game/frontend/assets/gidget/game/gidget-world.js)
