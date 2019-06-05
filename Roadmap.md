@@ -69,6 +69,7 @@ To be written...
   - [x] Primitives
   - [x] Syntax Highlighting
   - [ ] Popover on Click
+  - [ ] Value Result from State
 - [ ] Popover (`@/components/Gidget/Popover.vue`)
   - [ ] Variable Description
   - [ ] Examples
