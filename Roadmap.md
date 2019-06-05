@@ -108,3 +108,11 @@ To be written...
   - [x] Inject step/debug callbacks into user script
   - [x] Inject collection callbacks into user script
   - [x] Getter for all identifiers in user script
+- [x] JS-Stepper (`@/assets/gidget/lang/js-stepper`)
+  - [x] Getter for data from evaluated code
+  - [x] Object `__spy__`ing
+  - [x] Entering/exiting `__scope__`
+  - [x] `__collect__` data
+  - [x] Code evaluation
+  - [x] Code stepping
+  - [x] Error callback
