@@ -23,14 +23,14 @@ To be written...
 
 
 ### Game Components
-- [ ] Game
+- [ ] Game (`@/components/Gidget/Game`)
   - [x] Step Handling
   - [ ] Error Handling
   - [ ] Success Handling
   - [x] Reference Reassignment on State Restoration
   - [ ] Prettify
   - [ ] Tutorial
-- [x] World
+- [x] World (`@/components/Gidget/World.vue`)
   - [ ] Tile Position popup
   - [x] Reactive Object Positioning
 - [x] Object (`@/components/Gidget/Object.vue`)
@@ -41,7 +41,7 @@ To be written...
 - [ ] Tile (`@/components/Gidget/Tile.vue`)
   - [x] Display Tile Sprite
   - [ ] Tile Selection
-- [ ] Inspector
+- [ ] Inspector (`@/components/Gidget/Inspector.vue`)
   - [x] Object Icon
   - [x] Display Props with Value component
   - [ ] Prettify
@@ -51,7 +51,7 @@ To be written...
   - [ ] Breakpoints
   - [ ] Variable Popovers
   - [ ] Prettify
-- [ ] Dialogue
+- [ ] Dialogue (`@/components/Gidget/Dialogue.vue`)
   - [x] Previous and Next buttons
   - [x] Message Repeat Counter
   - [ ] Glow on new message
@@ -68,6 +68,7 @@ To be written...
   - [x] Arrays
   - [x] Primitives
   - [x] Syntax Highlighting
+  - [ ] Popover on Click
 - [ ] Popover (`@/components/Gidget/Popover.vue`)
   - [ ] Variable Description
   - [ ] Examples
