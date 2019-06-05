@@ -96,8 +96,15 @@ To be written...
   - [x] Object Initialization
   - [x] Step walking
   - [x] Grabbing/Dropping
-- [ ] Game  (`@/assets/gidget/game/gidget-game.js`)
+- [ ] Game (`@/assets/gidget/game/gidget-game.js`)
   - [x] State Creation/Restoration
   - [x] Script Evaluation using js-stepper (with imports)
   - [x] Stepping
   - [ ] Step Explaining
+
+### Language Tools
+- [x] JS-Injector (`@/assets/gidget/lang/js-injector.js`)
+  - [x] Parse script with Esprima
+  - [x] Inject step/debug callbacks into user script
+  - [x] Inject collection callbacks into user script
+  - [x] Getter for all identifiers in user script
