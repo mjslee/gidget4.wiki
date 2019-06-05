@@ -1,9 +1,9 @@
-### Backend Roadmap
+## Backend Roadmap
 To be written...
 
-### Frontend Roadmap
+## Frontend Roadmap
 
-#### Views
+### Views
 - [ ] Users
   - [ ] Authentication
   - [ ] Google
@@ -13,7 +13,6 @@ To be written...
 - [ ] Account Settings
   - [ ] Delete Account
 - [ ] Badges/Achievements
-
 - [ ] Teachers
   - [ ] Students
     - [ ] Add
@@ -23,7 +22,7 @@ To be written...
   - [ ] Classroom
 
 
-#### Game Components
+### Game Components
 - [ ] Game
   - [x] Step Handling
   - [ ] Error Handling
