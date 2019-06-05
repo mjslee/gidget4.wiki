@@ -74,3 +74,20 @@ To be written...
   - [ ] Variable Description
   - [ ] Examples
   - [ ] Live Examples
+  
+### Game Engine
+
+- [x] World (`/assets/gidget/game/gidget-world.js`)
+  - [x] World Initialization
+  - [x] Messages
+  - [x] Object
+    - [x] Creation/Addition
+    - [x] Retrieval/Get
+    - [x] Removal
+    - [x] Grabbing
+    - [x] Movement
+    - [x] Walk Path Calc
+    - [x] Boundaries (with scale calculation)
+    - [x] Collision Detection
+    - [x] Say messages
+    - [x] Exporting
