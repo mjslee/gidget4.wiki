@@ -77,17 +77,22 @@ To be written...
   
 ### Game Engine
 
-- [x] World (`/assets/gidget/game/gidget-world.js`)
+- [x] World (`@/assets/gidget/game/gidget-world.js`)
   - [x] World Initialization
   - [x] Messages
-  - [x] Object
+  - [x] Objects
     - [x] Creation/Addition
+    - [x] Mixins
     - [x] Retrieval/Get
     - [x] Removal
-    - [x] Grabbing
+    - [x] Grabbing/Dropping
     - [x] Movement
     - [x] Walk Path Calc
     - [x] Boundaries (with scale calculation)
     - [x] Collision Detection
     - [x] Say messages
     - [x] Exporting
+- [x] Object (`@/assets/gidget/game/gidget-object.js`)
+  - [x] Object Initialization
+  - [x] Step walking
+  - [x] Grabbing/Dropping
