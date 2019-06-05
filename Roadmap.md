@@ -96,3 +96,8 @@ To be written...
   - [x] Object Initialization
   - [x] Step walking
   - [x] Grabbing/Dropping
+- [ ] Game  (`@/assets/gidget/game/gidget-game.js`)
+  - [x] State Creation/Restoration
+  - [x] Script Evaluation using js-stepper (with imports)
+  - [x] Stepping
+  - [ ] Step Explaining
