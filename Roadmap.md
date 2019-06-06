@@ -74,6 +74,8 @@ To be written...
   - [ ] Variable Description
   - [ ] Examples
   - [ ] Live Examples
+- [ ] Logger
+  - [ ] Webhooks
   
 ### Game Engine
 
