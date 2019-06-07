@@ -38,6 +38,7 @@ To be written...
   - [x] Overhead Label
   - [x] Scale
   - [ ] Animations
+  - [ ] Facial Expressions
 - [ ] Tile (`@/components/Gidget/Tile.vue`)
   - [x] Display Tile Sprite
   - [ ] Tile Selection
