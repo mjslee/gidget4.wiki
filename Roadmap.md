@@ -1,5 +1,38 @@
-## Backend Roadmap
-To be written...
+## API
+- [ ] Authentication
+  - [ ] *name of auth framework, probably Socialite*
+- [ ] Registration
+  - [ ] Sign up
+  - [ ] Validation
+- [ ] User Settings
+- [ ] Classrooms
+  - [ ] Classroom CRUD
+    - [ ] Classroom Options
+  - [ ] Student CRUD
+    - [ ] Student Progress Page
+- [ ] Logging
+  - [ ] Design logging spec
+  - [ ] Logging callbacks
+    - [ ] Periodic callbacks update same row
+- [ ] Achievements
+  - [ ] Achievement List
+  - [ ] Mile Stones / Badges
+  - [ ] Prevent user from cheating achievment page (maybe)
+  - [ ] Progress
+- [ ] Admin Pages
+  - [ ] Data Formatting for Charts, Graphs, etc...
+  - [ ] Student Stats
+    - [ ] Pass Rate
+    - [ ] Fail Rate
+    - [ ] Run Count
+    - [ ] Timestamps
+  - [ ] Level Stats
+    - [ ] Pass Rate
+    - [ ] Fail Rate
+    - [ ] Run Count
+    - [ ] Timestamps
+    - [ ] Code Changes (we'll use similarity % for this)
+
 
 ## Frontend Roadmap
 
@@ -12,7 +45,7 @@ To be written...
 - [ ] Registration
 - [ ] Account Settings
   - [ ] Delete Account
-- [ ] Badges/Achievements
+- [ ] Milestones/Badges/Achievements
 - [ ] Teachers
   - [ ] Students
     - [ ] Add
@@ -77,7 +110,7 @@ To be written...
   - [ ] Live Examples
 - [ ] Logger
   - [ ] Webhooks
-  
+
 ### Game Engine
 
 - [x] World (`@/assets/gidget/game/gidget-world.js`)
