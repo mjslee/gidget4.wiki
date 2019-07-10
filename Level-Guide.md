@@ -1,0 +1,23 @@
+```json
+{
+  "code": "function grabThing(name) {\n  Gidget.goto(name)\n  Gidget.grab(name)\n}\n\ngrabThing('Puppy')\ngrabThing('Bunny')",
+  "size": 4,
+  "tiles": [
+    { "type": "dirt", "position": { "x": 1, "y": 2 }}
+  ],
+  "objects": [
+    { "type": "Gidget", "mixins": ["Player"], "position": { "x": 1, "y": 1 } },
+    { "type": "Puppy", "position": { "x": 2, "y": 3 } },
+    { "type": "Bunny", "position": { "x": 2, "y": 2 } }
+  ],
+  "goals": [
+    { "assert": "equal", "arguments": [ "Gidget.position", "Puppy1.position" ] },
+    { "assert": "equal", "arguments": [ "x", 5 ] },
+    { "assert": "equal", "arguments": [ "y", "'cool'" ] }
+  ],
+  "dialogue": [
+    { "text": "# Puppy\n[[Puppy]] Puppy ```javascript\nlet x = 5;```" },
+    { "text": "Feel free to modify, delete, or reuse any of the code I give you! There should be clues inside to teach you how to use my commands effectively!" }
+  ]
+}
+```
