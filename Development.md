@@ -1,3 +1,60 @@
+# Development Tools
+Your workspace is arguably the most important thing you'll need to set up.
+Without your workspace, there is no productivity. Please note that all
+recommendations below are only recommendations, if you have a workflow that you
+are comfortable with, do it your way.
+
+
+#### Operating Systems
+Starting off with [Operating
+Systems](https://en.wikipedia.org/wiki/Operating_system)...
+
+1. It is highly recommended to develop on a [Linux-based
+   distribution](https://itsfoss.com/best-linux-beginners/) such as
+   [Ubuntu](https://ubuntu.com/).
+2. macOS comes in as a close second.
+3. Anything purely Windows is guaranteed to be a headache, so if it's a must,
+   use [Windows Subsystem for
+   Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) with
+   [Ubuntu](https://www.microsoft.com/en-us/p/ubuntu-1804-lts/9n9tngvndl3q)
+   running on it.
+
+
+#### Browsers
+For development, it's recommended to use a Chromium-based browser such as
+[Chromium](https://www.chromium.org) or [Brave](https://brave.com). Whilst not
+recommended, [Google Chrome](https://www.google.com/chrome) is also a choice if
+you aren't too privacy-minded.
+
+[Firefox](https://www.mozilla.org/en-US/firefox/) is also a good choice as its
+devtools are the most complete and polished, however, it performs visually
+worse in-game (stuttering, etc.) and always will due to no fault of ours.
+
+The Vue.js devtools extension [for
+Chromium](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en)
+or [for
+Firefox](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/) is
+also extremely helpful.
+
+Testing in all major brower engines is required before commiting any frontend
+update.
+
+
+#### Editors
+Your (code) editor is your most important tool. Pick one and learn it well.
+Learn its keybindings for a massive speed boost.
+
+Here are some commonly used editors, in order of recommendation:
+1. [Visual Studio Code](https://code.visualstudio.com) (open-source with large
+   community support and [support for
+   WSL](https://code.visualstudio.com/docs/remote/wsl))
+2. [Sublime Text 3](https://www.sublimetext.com) (very fast but closed-source)
+3. [Atom](https://atom.io) (slow, open-source)
+4. [Webstorm / PHPStorm](https://www.jetbrains.com/webstorm) (slow,
+   closed-source, complicates things)
+
+
+
 # Frontend Development
 
 Gidget's frontend is a single-page application (SPA) utilizing the
@@ -6,22 +63,45 @@ Gidget's frontend is a single-page application (SPA) utilizing the
 Gidget uses [Nuxt.js](https://nuxtjs.org/) on top of Vue for its modular
 structure.
 
-## Quick Start
-1. Clone this repository.
+The Gidget Game logic is considered to be a part of the frontend.
+
+## System Setup
+Install [Node.js](https://nodejs.org) and npm using a package manager.
+```sh
+# Ubuntu
+sudo apt install nodejs npm
+
+# macOS
+brew install node
+```
+
+
+
+## Project Setup
+1. Clone the Gidget repository.
 ```sh
 git clone git@github.com:mjslee/gidget4.git
 cd gidget4/
 ```
 
-2. Install all dependencies.
+2. Checkout a working branch. (Ask if you don't know which one)
+```sh
+git checkout game
+# game as an example
+```
+
+3. Install node dependencies.
 ```sh
 npm install
 ```
 
-3. Run development server.
+4. Run development server.
 ```sh
 npm run dev
 ```
+
+5. Open the link provided by the previous command.
+
 
 ## Tests
 Tests are handled using [Jest](https://jestjs.io/).
