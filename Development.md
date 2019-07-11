@@ -17,7 +17,8 @@ Systems](https://en.wikipedia.org/wiki/Operating_system)...
    use [Windows Subsystem for
    Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) with
    [Ubuntu](https://www.microsoft.com/en-us/p/ubuntu-1804-lts/9n9tngvndl3q)
-   running on it.
+   running on it. Although slower, running Ubuntu inside of a [virtual
+   machine](https://www.virtualbox.org) is also an option.
 
 
 #### Browsers
