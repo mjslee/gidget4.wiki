@@ -1,4 +1,4 @@
-## Level Object
+# Level Object
 Gidget Levels are [JSON Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON).
 
 As a frustration warning, JSON is **VERY** strict. Make sure to use quotes
@@ -9,7 +9,7 @@ It's good practice to validate your JSON code to check for errors. A good
 online validator is [JSONLint](https://jsonlint.com/).
 
 
-## Level Object Breakdown
+# Level Object Breakdown
 
 Below is an example level that includes the objects: `Gidget` and `Puppy`.
 `Gidget` contains a mixin named `Player` that provides exposed methods and
@@ -62,7 +62,7 @@ methods.
 }
 ```
 
-### The `code` key (string)
+## The `code` key (string)
 The `code` key represents the initial value that fills the in-game code editor.
 
 ##### New Lines
@@ -94,12 +94,12 @@ function example() {
 ```
 
 
-### The `size` key (number)
+## The `size` key (number)
 The `size` key represents the size of the world diagonally.
 Meaning the columns and rows count will be equal to `size`.
 
 
-### The `tiles` key (array[object])
+## The `tiles` key (array[object])
 Tiles are purely cosmetic. The game engine has no idea that they exist, however
 the UI knows and will place the specified tile type in the specified position.
 Tile positions not set will default to `grass`.
@@ -119,7 +119,7 @@ Each tile is its own object and can include the following keys:
 ```
 
 
-### The `objects` key (array[object])
+## The `objects` key (array[object])
 Objects are sometimes referred to as `GidgetObject` as to not use the
 ECMAScript keyword.
 
@@ -143,7 +143,7 @@ Each object may contain the following keys:
 ```
 
 
-### The `goals` key (array[object])
+## The `goals` key (array[object])
 Goals are simply [assertions](https://nodejs.org/api/assert.html).
 Each goal requires an `assert` key and `arguments` to run the assertion against.
 
@@ -164,7 +164,7 @@ Each goal object may contain the following keys:
 ```
 
 
-### The `dialogue` key (array[object])
+## The `dialogue` key (array[object])
 Dialogue objects must contain a `text` key for the text to be displayed in the
 in-game dialogue box.
 
