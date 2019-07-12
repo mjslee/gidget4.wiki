@@ -32,7 +32,7 @@ devtools are the most complete and polished, however, it performs visually
 worse in-game (stuttering, etc.) and always will due to no fault of ours.
 
 The Vue.js devtools extension [for
-Chromium](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en)
+Chromium](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
 or [for
 Firefox](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/) is
 also extremely helpful.
@@ -67,15 +67,21 @@ structure.
 The Gidget Game logic is considered to be a part of the frontend.
 
 ## System Setup
-Install [Node.js](https://nodejs.org) and npm using a package manager.
+Have your system up-to-date.
 ```sh
-# Ubuntu
-sudo apt install nodejs npm
-
-# macOS
-brew install node
+# Ubuntu (+ WSL)
+sudo apt update && sudo apt upgrade
 ```
 
+Install [git](https://git-scm.com), [node.js](https://nodejs.org), and
+[npm](https://npmjs.com) using a package manager.
+```sh
+# Ubuntu (+ WSL)
+sudo apt install -y git nodejs npm
+
+# macOS
+brew install git node
+```
 
 
 ## Project Setup
@@ -91,17 +97,22 @@ git checkout game
 # game as an example
 ```
 
-3. Install node dependencies.
+3. Change the directory to the `frontend` directory.
+```sh
+cd frontend/
+```
+
+4. Install node dependencies.
 ```sh
 npm install
 ```
 
-4. Run development server.
+5. Run development server.
 ```sh
 npm run dev
 ```
 
-5. Open the link provided by the previous command.
+6. Open the link provided by the previous command.
 
 
 ## Tests
