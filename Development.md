@@ -136,4 +136,51 @@ npm run test
 
 
 # Backend Development
-Coming soon...
+The [docker](https://docs.docker.com/) engine and
+[docker-compose](https://docs.docker.com/compose/) must be present on your
+system.
+
+## Scripts
+Many convenience scripts exist in the `@/scripts` directory.
+
+The `@/scripts` directory can be added to the path either manually or by running
+ in the project's root directory.
+This will allow the ability to run any script from any location provided that
+it's done within the same shell session.
+
+Here's an example:
+```bash
+# Source the activate script to add `@/scripts` to `$PATH`.
+source activate
+
+# Now we have the ability to run any script from any directory.
+cd ./backend
+artisan serve
+```
+
+In the above example, notice how we aren't required to call `../scripts/artisan`
+when we are inside of the `@/backend` directory
+
+## Database
+Gidget 4 uses [Postgres](https://postgresql.org/) for it's database.
+
+Getting a database container up and running is as easy as running:
+```bash
+docker-compose up db
+```
+
+## PHP
+For dynamic content retrieval and data collection, Gidget 4's backend uses
+[PHP](https://php.net) and the [Laravel](https://laravel.com/) framework.
+
+Inside of the `@/scripts` directory, there is a convenient script named
+`./artisan` that will launch the `artisan` command inside of the PHP container.
+```bash
+# After running `source activate`
+# Start the PHP development server at http://0.0.0.0:8000
+artisan serve --host=0.0.0.0
+
+# Otherwise without `source activate`:
+cd scripts/
+./artisan serve --host=0.0.0.0
+```
