@@ -1,3 +1,16 @@
+# Fundamental Skills
+A fundamental understanding of the following technologies are required:
+- sh / bash / zsh ([`source`](https://bash.cyberciti.biz/guide/Source_command)
+  should be understood)
+- [git](https://git-scm.com/)
+- [docker-compose](https://docs.docker.com/compose/)
+- [NuxtJS](https://nuxtjs.org/)
+- [VueJS](https://vuejs.org/)
+- [Laravel](https://laravel.com/)
+
+A side note: `@` (as in `@/backend`) refers to the project's root directory,
+therefore, it will not work in a shell environment.
+
 # Development Tools
 Your workspace is arguably the most important thing you'll need to set up.
 Without your workspace, there is no productivity. Please note that all
