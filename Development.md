@@ -17,7 +17,6 @@ Without your workspace, there is no productivity. Please note that all
 recommendations below are only recommendations, if you have a workflow that you
 are comfortable with, do it your way.
 
-
 #### Operating Systems
 Starting off with [Operating
 Systems](https://en.wikipedia.org/wiki/Operating_system)...
@@ -42,7 +41,7 @@ you aren't too privacy-minded.
 
 [Firefox](https://www.mozilla.org/en-US/firefox/) is also a good choice as its
 devtools are the most complete and polished, however, it performs visually
-worse in-game (stuttering, etc.) and always will due to no fault of ours.
+worse in-game (stuttering, etc.) and always will, due to no fault of ours.
 
 The Vue.js devtools extension [for
 Chromium](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
@@ -51,7 +50,7 @@ Firefox](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/) is
 also extremely helpful.
 
 Testing in all major brower engines is required before commiting any frontend
-update.
+update to the `master` or `dev` branch.
 
 
 #### Editors
@@ -66,7 +65,6 @@ Here are some commonly used editors, in order of recommendation:
 3. [Atom](https://atom.io) (slow, open-source)
 4. [Webstorm / PHPStorm](https://www.jetbrains.com/webstorm) (slow,
    closed-source, complicates things)
-
 
 
 # Frontend Development
