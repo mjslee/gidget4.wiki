@@ -167,10 +167,13 @@ Getting a database container up and running is as easy as running:
 docker-compose up db
 ```
 
+We will need to run migrations to create the database tables.
+
 ## PHP
 For dynamic content retrieval and data collection, Gidget 4's backend uses
-[PHP](https://php.net) and the [Laravel](https://laravel.com/) framework.
+[PHP](https://php.net) with the [Laravel](https://laravel.com/) framework.
 
+### Scripts
 Inside of the `@/scripts` directory, there is a convenient script named
 `./artisan` that will launch the `artisan` command inside of the PHP container.
 ```bash
@@ -178,7 +181,27 @@ Inside of the `@/scripts` directory, there is a convenient script named
 # Start the PHP development server at http://0.0.0.0:8000
 artisan serve --host=0.0.0.0
 
-# Otherwise without `source activate`:
+# OR: without `source activate`:
 cd scripts/
 ./artisan serve --host=0.0.0.0
+```
+
+### Setup
+Before starting the PHP container, a bit of setup needs to be done first.
+
+First, we need to create the environment file: `.env`
+```bash
+# While inside the project's root directory
+cd ./backend
+
+# Duplicate _env to .env
+cp _env .env
+
+# Edit .env to your specifications
+vi .env
+```
+
+Second, an app key needs to be generated.
+```
+artisan key:generate
 ```
