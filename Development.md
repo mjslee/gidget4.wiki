@@ -173,6 +173,11 @@ We will need to run migrations to create the database tables.
 For dynamic content retrieval and data collection, Gidget 4's backend uses
 [PHP](https://php.net) with the [Laravel](https://laravel.com/) framework.
 
+Start the PHP container:
+```bash
+docker-compose up php
+```
+
 ### Scripts
 Inside of the `@/scripts` directory, there is a convenient script named
 `./artisan` that will launch the `artisan` command inside of the PHP container.
@@ -204,4 +209,16 @@ vi .env
 Second, an app key needs to be generated.
 ```
 artisan key:generate
+```
+
+### Quickstart
+```bash
+# Launch PHP and DB containers
+docker-compose up php db
+
+# Add scripts dir to $PATH
+source artisan
+
+# Run backend development server
+artisan serve
 ```
