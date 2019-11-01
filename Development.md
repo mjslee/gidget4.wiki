@@ -213,12 +213,13 @@ artisan key:generate
 
 ### Quickstart
 ```bash
-# Launch PHP and DB containers
-docker-compose up php db
+# Add ./scripts to $PATH
+source activate
 
-# Add scripts dir to $PATH
-source artisan
+# Set up backend development environment
+# This script only needs to be ran once
+backend_dev_setup
 
-# Run backend development server
-artisan serve
+# Start db and php containers
+docker-compose up db php
 ```
