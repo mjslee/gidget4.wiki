@@ -44,3 +44,20 @@ The `birthday` field is of the `TIMESTAMP` data type for the same reason.
 | gender                | `VARCHAR(255)` | NULLABLE   | Gender of user.              |
 | has_coding_experience | `VARCHAR(255)` | NULLABLE   | Coding experience of user.   |
 | birthday              | `TIMESTAMP`    | NULLABLE   | Only year is needed for now. |
+
+
+## `levels` Table
+
+### Description
+The `levels` table contains official and user-created levels.
+
+### Schema
+| Field       | Type           | Options      | Description                         |
+| -           | -              | -            | -                                   |
+| id          | `BIGINT`       | PK, AI       | Incrementing identifier.            |
+| user_id     | `BIGINT`       | FK, NULLABLE | References `users.id`.              |
+| code        | `VARCHAR(255)` |              | Human-readable level code.          |
+| name        | `VARCHAR(255)` |              | Name of level.                      |
+| description | `TEXT`         |              | Description of level.               |
+| level       | `JSON`         |              | Level JSON object.                  |
+| difficulty  | `JSON`         |              | Level difficulty. For internal use. |
