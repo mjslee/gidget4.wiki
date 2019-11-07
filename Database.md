@@ -23,3 +23,24 @@ Personal data belongs in the `user_profiles` table with a reference to `users.id
 | email_verified_at | `TIMESTAMP`    |         |                                 |
 | password          | `VARCHAR(255)` |         | Hashed password.                |
 | remember_token    | `VARCHAR(100)` |         | Login rememberance token.       |
+
+
+## `user_profiles` Table
+
+### Description
+`user_profiles` is a complementary table for the `users` table's rows.\
+Each editable field should be NULLABLE as to be optional for users to specify.
+
+`name`, `gender`, `has_coding_experience` fields are of `VARCHAR` type for more
+flexibility and more options in the future.
+The `birthday` field is of the `TIMESTAMP` data type for the same reason.
+
+### Schema
+| Field                 | Type           | Options    | Description                  |
+| -                     | -              | -          | -                            |
+| id                    | `BIGINT`       | PK, AI     | Incrementing identifier.     |
+| user_id               | `BIGINT`       | FK, UNIQUE | References `users.id`.       |
+| name                  | `VARCHAR(255)` | NULLABLE   | Name of user.                |
+| gender                | `VARCHAR(255)` | NULLABLE   | Gender of user.              |
+| has_coding_experience | `VARCHAR(255)` | NULLABLE   | Coding experience of user.   |
+| birthday              | `TIMESTAMP`    | NULLABLE   | Only year is needed for now. |
