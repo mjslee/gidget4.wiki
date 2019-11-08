@@ -23,6 +23,8 @@ Personal data belongs in the `user_profiles` table with a reference to `users.id
 | email_verified_at | `TIMESTAMP`    |         |                                 |
 | password          | `VARCHAR(255)` |         | Hashed password.                |
 | remember_token    | `VARCHAR(100)` |         | Login rememberance token.       |
+| last_ip_address   | `VARCHAR(255)` |         | Last IP address logged in with. |
+| last_user_agent   | `VARCHAR(255)` |         | Last user-agent logged in with. |
 
 
 ## `user_profiles` Table
