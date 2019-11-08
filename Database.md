@@ -39,7 +39,8 @@ Personal data belongs in the `user_profiles` table with a reference to `users.id
 }
 ```
 
-## `user_profiles` Table
+
+## Table: `user_profiles`
 
 ### Description
 `user_profiles` is a complementary table for the `users` table's rows.\
@@ -50,14 +51,27 @@ flexibility and more options in the future.
 The `birthday` field is of the `TIMESTAMP` data type for the same reason.
 
 ### Schema
-| Field                 | Type           | Options    | Description                  |
-| -                     | -              | -          | -                            |
-| id                    | `BIGINT`       | PK, AI     | Incrementing identifier.     |
-| user_id               | `BIGINT`       | FK, UNIQUE | References `users.id`.       |
-| name                  | `VARCHAR(255)` | NULLABLE   | Name of user.                |
-| gender                | `VARCHAR(255)` | NULLABLE   | Gender of user.              |
-| has_coding_experience | `VARCHAR(255)` | NULLABLE   | Coding experience of user.   |
-| birthday              | `TIMESTAMP`    | NULLABLE   | Only year is needed for now. |
+| Field             | Type           | Options    | Description                  |
+| -                 | -              | -          | -                            |
+| id                | `BIGINT`       | PK, AI     | Incrementing identifier.     |
+| user_id           | `BIGINT`       | FK, UNIQUE | References `users.id`.       |
+| name              | `VARCHAR(255)` | NULLABLE   | Name of user.                |
+| gender            | `VARCHAR(255)` | NULLABLE   | Gender of user.              |
+| coding_experience | `VARCHAR(255)` | NULLABLE   | Coding experience of user.   |
+| birthday          | `TIMESTAMP`    | NULLABLE   | Only year is needed for now. |
+
+
+### Example User Profile Row
+```yaml
+{
+  id: 1,
+  user_id: 1,
+  name: 'John Smith',
+  gender: 'Other',
+  coding_experience: 'Novice',
+  birthday: '2020-01-01 00:00:00'
+}
+```
 
 
 ## `levels` Table
