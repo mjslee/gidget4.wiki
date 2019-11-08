@@ -9,7 +9,7 @@ All fields are `NOT NULL` by default.
 
 # Tables
 
-## `users` Table
+## Table: `users`
 
 ### Description
 `users` table contains all basic user account requirements.\
@@ -26,6 +26,18 @@ Personal data belongs in the `user_profiles` table with a reference to `users.id
 | last_ip_address   | `VARCHAR(255)` |         | Last IP address logged in with. |
 | last_user_agent   | `VARCHAR(255)` |         | Last user-agent logged in with. |
 
+### Example User Row
+```yaml
+{
+  id: 1,
+  email: 'john@smith.com',
+  email_verified_at: '2020-01-01 00:00:00',
+  password: '$2y$12$g6bkbImLrKgNArKUsHR2w.08DG3sGL06DskYMWa88ZMIIpchbdAEa',
+  remember_token: 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX',
+  last_ip_address: '91.84.23.144',
+  last_user_agent: 'Mozilla/5.0 (X11; Linux x86_64; rv:70.0) Gecko/20100101 Firefox/70.0'
+}
+```
 
 ## `user_profiles` Table
 
