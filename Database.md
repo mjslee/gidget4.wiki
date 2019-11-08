@@ -66,3 +66,24 @@ The `levels` table contains official and user-created levels.
 | initial_code  | `TEXT`         |              | Initial code for level .             |
 | solution_code | `TEXT`         |              | Solution code for level.             |
 | difficulty    | `VARCHAR(17)`  |              | Level difficulty. For internal use.  |
+
+
+## `level_progress` Table
+
+### Description
+The `progress` table contains progress of a user's level completion.
+
+### Schema
+| Field             | Type        | Options      | Description                             |
+| -                 | -           | -            | -                                       |
+| id                | `BIGINT`    | PK, AI       | Incrementing identifier.                |
+| user_id           | `BIGINT`    | FK, NULLABLE | References `users.id`.                  |
+| level_id          | `BIGINT`    | FK, NULLABLE | References `levels.id`.                 |
+| load_count        | `INT`       |              | Count of times level was loaded.        |
+| tooltip_count     | `INT`       |              | Count of times tooltips were displayed. |
+| play_duration     | `BIGINT`    |              | Duration of total play time.            |
+| doc_duration      | `BIGINT`    |              | Duration of documentation focus.        |
+| focus_duration    | `BIGINT`    |              | Duration of game focus.                 |
+| idle_duration     | `BIGINT`    |              | Duration of unfocused idle time.        |
+| tutorial_duration | `BIGINT`    |              | Duration of tutorial focus.             |
+| completed_at      | `TIMESTAMP` |              | Timestamp of level completion.          |
