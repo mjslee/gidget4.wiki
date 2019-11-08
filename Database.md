@@ -87,3 +87,22 @@ The `progress` table contains progress of a user's level completion.
 | idle_duration     | `BIGINT`    |              | Duration of unfocused idle time.        |
 | tutorial_duration | `BIGINT`    |              | Duration of tutorial focus.             |
 | completed_at      | `TIMESTAMP` |              | Timestamp of level completion.          |
+
+
+## `code` Table
+
+### Description
+The `code` table contains user evaluated code and details about evaluation.
+
+### Schema
+| Field               | Type      | Options      | Description                               |
+| -                   | -         | -            | -                                         |
+| id                  | `BIGINT`  | PK, AI       | Incrementing identifier.                  |
+| user_id             | `BIGINT`  | FK, NULLABLE | References `users.id`.                    |
+| level_id            | `BIGINT`  | FK, NULLABLE | References `levels.id`.                   |
+| code                | `TEXT`    |              | Initial level code.                       |
+| code_hash           | `VARCHAR` |              | Hashed code value.                        |
+| step_count          | `INT`     |              | Count of eval steps.                      |
+| evaluation_count    | `INT`     |              | Count of times identical code was evaled. |
+| evaluation_duration | `BIGINT`  |              | Time taken to execute.                    |
+| ip_address          | `VARCHAR` |              | Initial level code.                       |
