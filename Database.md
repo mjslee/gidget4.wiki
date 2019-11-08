@@ -74,7 +74,7 @@ The `birthday` field is of the `TIMESTAMP` data type for the same reason.
 ```
 
 
-## `levels` Table
+## Table: `levels`
 
 ### Description
 The `levels` table contains official and user-created levels.
@@ -84,17 +84,34 @@ The `levels` table contains official and user-created levels.
 | -             | -              | -            | -                                    |
 | id            | `BIGINT`       | PK, AI       | Incrementing identifier.             |
 | user_id       | `BIGINT`       | FK, NULLABLE | References `users.id`.               |
-| code          | `VARCHAR(255)` |              | Human-readable level code.           |
 | name          | `VARCHAR(255)` |              | Name of level.                       |
 | description   | `TEXT`         |              | Description of level.                |
 | type          | `VARCHAR(17)`  |              | Type of level. (`norm`, `exam`, ...) |
+| published     | `BOOLEAN`      |              | Public availability of level.        |
 | level         | `JSON`         |              | Level JSON object.                   |
-| initial_code  | `TEXT`         |              | Initial code for level .             |
 | solution_code | `TEXT`         |              | Solution code for level.             |
 | difficulty    | `VARCHAR(17)`  |              | Level difficulty. For internal use.  |
 
 
-## `level_progress` Table
+### Example Level Row
+```yaml
+{
+  id: 1,
+  user_id: 1,
+  name: 'My First Level',
+  description: 'This is my very first level.',
+  type: 'normal',
+  published: false,
+  level: {
+    code: 'left()',
+    size: 3
+    ...
+  },
+  solution_code: 'right()',
+  difficulty: 'Easy'
+}
+```
+
 
 ### Description
 The `progress` table contains progress of a user's level completion.
