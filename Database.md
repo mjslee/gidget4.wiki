@@ -54,12 +54,15 @@ The `birthday` field is of the `TIMESTAMP` data type for the same reason.
 The `levels` table contains official and user-created levels.
 
 ### Schema
-| Field       | Type           | Options      | Description                         |
-| -           | -              | -            | -                                   |
-| id          | `BIGINT`       | PK, AI       | Incrementing identifier.            |
-| user_id     | `BIGINT`       | FK, NULLABLE | References `users.id`.              |
-| code        | `VARCHAR(255)` |              | Human-readable level code.          |
-| name        | `VARCHAR(255)` |              | Name of level.                      |
-| description | `TEXT`         |              | Description of level.               |
-| level       | `JSON`         |              | Level JSON object.                  |
-| difficulty  | `JSON`         |              | Level difficulty. For internal use. |
+| Field         | Type           | Options      | Description                          |
+| -             | -              | -            | -                                    |
+| id            | `BIGINT`       | PK, AI       | Incrementing identifier.             |
+| user_id       | `BIGINT`       | FK, NULLABLE | References `users.id`.               |
+| code          | `VARCHAR(255)` |              | Human-readable level code.           |
+| name          | `VARCHAR(255)` |              | Name of level.                       |
+| description   | `TEXT`         |              | Description of level.                |
+| type          | `VARCHAR(17)`  |              | Type of level. (`norm`, `exam`, ...) |
+| level         | `JSON`         |              | Level JSON object.                   |
+| initial_code  | `TEXT`         |              | Initial code for level .             |
+| solution_code | `TEXT`         |              | Solution code for level.             |
+| difficulty    | `VARCHAR(17)`  |              | Level difficulty. For internal use.  |
