@@ -217,3 +217,15 @@ The `code` table contains user evaluated code and details about evaluation.
   user_agent: 'Mozilla/5.0 (X11; Linux x86_64; rv:70.0) Gecko/20100101 Firefox/70.0'
 }
 ```
+
+
+## (Unfinished) Table: `events`
+
+### Description
+
+### Schema
+| Field               | Type      | Options      | Description                              |
+| -                   | -         | -            | -                                        |
+| id                  | `BIGINT`  | PK, AI       | Incrementing identifier.                 |
+| user_id             | `BIGINT`  | FK, NULLABLE | References `users.id`.                   |
+| level_id            | `BIGINT`  | FK, NULLABLE | References `levels.id`.                  |
