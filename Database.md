@@ -183,19 +183,37 @@ The `progress` table contains progress of a user's level completion.
 ```
 
 
+## Table: `code`
 
 ### Description
 The `code` table contains user evaluated code and details about evaluation.
 
 ### Schema
-| Field               | Type      | Options      | Description                               |
-| -                   | -         | -            | -                                         |
-| id                  | `BIGINT`  | PK, AI       | Incrementing identifier.                  |
-| user_id             | `BIGINT`  | FK, NULLABLE | References `users.id`.                    |
-| level_id            | `BIGINT`  | FK, NULLABLE | References `levels.id`.                   |
-| code                | `TEXT`    |              | Initial level code.                       |
-| code_hash           | `VARCHAR` |              | Hashed code value.                        |
-| step_count          | `INT`     |              | Count of eval steps.                      |
-| evaluation_count    | `INT`     |              | Count of times identical code was evaled. |
-| evaluation_duration | `BIGINT`  |              | Time taken to execute.                    |
-| ip_address          | `VARCHAR` |              | Initial level code.                       |
+| Field                  | Type           | Options      | Description                               |
+| -                      | -              | -            | -                                         |
+| id                     | `BIGINT`       | PK, AI       | Incrementing identifier.                  |
+| user_id                | `BIGINT`       | FK, NULLABLE | References `users.id`.                    |
+| level_id               | `BIGINT`       | FK, NULLABLE | References `levels.id`.                   |
+| code                   | `TEXT`         |              | Initial level code.                       |
+| code_hash              | `VARCHAR`      |              | Hashed code value.                        |
+| step_count             | `INT`          |              | Count of eval steps.                      |
+| evaluation_count       | `INT`          |              | Count of times identical code was evaled. |
+| evaluation_duration_ms | `BIGINT`       |              | Milliseconds taken to execute.            |
+| ip_address             | `VARCHAR`      |              | User IP address.                          |
+| user_agent             | `VARCHAR(255)` |              | Browser user-agent.                       |
+
+### Example Code Row
+```yaml
+{
+  id: 1,
+  user_id: 1,
+  level_id: 1,
+  code: 'left()',
+  code_hash: 'c2ba84a007c10beaf9474970847e0e13',
+  step_count: 1,
+  evaluation_count: 4,
+  evaluation_duration_ms: 100,
+  ip_address: '91.84.23.144',
+  user_agent: 'Mozilla/5.0 (X11; Linux x86_64; rv:70.0) Gecko/20100101 Firefox/70.0'
+}
+```
