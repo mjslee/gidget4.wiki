@@ -140,26 +140,49 @@ The `level_sets` table contains a set of levels to be used as a curriculum.
 ```
 
 
+## Table: `level_progress`
+
 ### Description
 The `progress` table contains progress of a user's level completion.
 
 ### Schema
-| Field             | Type        | Options      | Description                             |
-| -                 | -           | -            | -                                       |
-| id                | `BIGINT`    | PK, AI       | Incrementing identifier.                |
-| user_id           | `BIGINT`    | FK, NULLABLE | References `users.id`.                  |
-| level_id          | `BIGINT`    | FK, NULLABLE | References `levels.id`.                 |
-| load_count        | `INT`       |              | Count of times level was loaded.        |
-| tooltip_count     | `INT`       |              | Count of times tooltips were displayed. |
-| play_duration     | `BIGINT`    |              | Duration of total play time.            |
-| doc_duration      | `BIGINT`    |              | Duration of documentation focus.        |
-| focus_duration    | `BIGINT`    |              | Duration of game focus.                 |
-| idle_duration     | `BIGINT`    |              | Duration of unfocused idle time.        |
-| tutorial_duration | `BIGINT`    |              | Duration of tutorial focus.             |
-| completed_at      | `TIMESTAMP` |              | Timestamp of level completion.          |
+| Field             | Type        | Options      | Description                              |
+| -                 | -           | -            | -                                        |
+| id                | `BIGINT`    | PK, AI       | Incrementing identifier.                 |
+| user_id           | `BIGINT`    | FK, NULLABLE | References `users.id`.                   |
+| level_id          | `BIGINT`    | FK, NULLABLE | References `levels.id`.                  |
+| load_count        | `INT`       |              | Count of times level was loaded.         |
+| tooltip_count     | `INT`       |              | Count of times tooltips were displayed.  |
+| restore_count     | `INT`       |              | Amount of times restore button was used. |
+| reset_count       | `INT`       |              | Amount of times reset button was used.   |
+| play_duration     | `BIGINT`    |              | Duration of total play time.             |
+| doc_duration      | `BIGINT`    |              | Duration of documentation focus.         |
+| focus_duration    | `BIGINT`    |              | Duration of game focus.                  |
+| idle_duration     | `BIGINT`    |              | Duration of unfocused idle time.         |
+| tutorial_duration | `BIGINT`    |              | Duration of tutorial focus.              |
+| completed_at      | `TIMESTAMP` | NULLABLE     | Timestamp of level completion.           |
+
+### Example Level Set Row
+```yaml
+{
+  id: 1,
+  user_id: 1,
+  level_id: 1,
+  load_count: 5,
+  tooltip_count: 5,
+  restore_count: 3,
+  reset_count: 0,
+  play_duration: 300,
+  doc_duration: 90,
+  focus_duration: 240,
+  idle_duration: 60,
+  tutorial_duration: 30,
+  completed_at: null,                  // Incomplete
+  completed_at: '2020-01-01 00:00:00'  // Complete
+}
+```
 
 
-## `code` Table
 
 ### Description
 The `code` table contains user evaluated code and details about evaluation.
