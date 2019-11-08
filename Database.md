@@ -113,6 +113,33 @@ The `levels` table contains official and user-created levels.
 ```
 
 
+
+## Table: `level_sets`
+
+### Description
+The `level_sets` table contains a set of levels to be used as a curriculum.
+
+### Schema
+| Field       | Type           | Options      | Description                       |
+| -           | -              | -            | -                                 |
+| id          | `BIGINT`       | PK, AI       | Incrementing identifier.          |
+| user_id     | `BIGINT`       | FK, NULLABLE | References `users.id`.            |
+| name        | `VARCHAR(255)` |              | Name of level set.                |
+| description | `TEXT`         |              | Description of level set.         |
+| published   | `BOOLEAN`      |              | Public availability of level set. |
+
+### Example Level Set Row
+```yaml
+{
+  id: 1,
+  user_id: 1,
+  name: 'My First Level Set',
+  description: 'This is my very first level set.',
+  published: false
+}
+```
+
+
 ### Description
 The `progress` table contains progress of a user's level completion.
 
