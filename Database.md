@@ -80,17 +80,18 @@ The `birthday` field is of the `TIMESTAMP` data type for the same reason.
 The `levels` table contains official and user-created levels.
 
 ### Schema
-| Field         | Type           | Options      | Description                          |
-| -             | -              | -            | -                                    |
-| id            | `BIGINT`       | PK, AI       | Incrementing identifier.             |
-| user_id       | `BIGINT`       | FK, NULLABLE | References `users.id`.               |
-| name          | `VARCHAR(255)` |              | Name of level.                       |
-| description   | `TEXT`         |              | Description of level.                |
-| type          | `VARCHAR(17)`  |              | Type of level. (`norm`, `exam`, ...) |
-| published     | `BOOLEAN`      |              | Public availability of level.        |
-| level         | `JSON`         |              | Level JSON object.                   |
-| solution_code | `TEXT`         |              | Solution code for level.             |
-| difficulty    | `VARCHAR(17)`  |              | Level difficulty. For internal use.  |
+| Field         | Type           | Options      | Default | Description                                   |
+| -             | -              | -            | -       | -                                             |
+| id            | `BIGINT`       | PK, AI       |         | Incrementing identifier.                      |
+| user_id       | `BIGINT`       | FK, NULLABLE |         | References `users.id`.                        |
+| name          | `VARCHAR(255)` |              |         | Name of level.                                |
+| description   | `TEXT`         |              |         | Description of level.                         |
+| type          | `VARCHAR(16)`  |              |         | Type of level. (`norm`, `exam`, ...)          |
+| level         | `JSON`         |              |         | Level JSON object.                            |
+| solution_code | `TEXT`         |              |         | Solution code for level.                      |
+| difficulty    | `VARCHAR(16)`  |              | `''`    | Level difficulty. For internal use.           |
+| published     | `BOOLEAN`      |              | `false` | Public availability of level.                 |
+| official      | `BOOLEAN`      |              | `false` | Official level is editable by administrators. |
 
 
 ### Example Level Row
