@@ -232,3 +232,19 @@ The `code` table contains user evaluated code and details about evaluation.
 | id       | `BIGINT` | PK, AI       | Incrementing identifier. |
 | user_id  | `BIGINT` | FK, NULLABLE | References `users.id`.   |
 | level_id | `BIGINT` | FK, NULLABLE | References `levels.id`.  |
+
+
+# Junction Tables
+
+## Table: `level_level_set`
+
+### Description
+Table `level_sets` can own many `levels`.
+
+### Schema
+| Field        | Type     | Options | Description                          |
+| -            | -        | -       | -                                    |
+| id           | `BIGINT` | PK, AI  | Incrementing identifier.             |
+| level_set_id | `BIGINT` | FK      | References `level_sets.id`.          |
+| level_id     | `BIGINT` | FK      | References `levels.id`.              |
+| position     | `INT`    |         | The level's position in a level set. |
