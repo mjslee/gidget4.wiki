@@ -218,8 +218,8 @@ source activate
 
 # Set up backend development environment
 # This script only needs to be ran once
-backend_dev_setup
+setup_dev_backend
 
 # Start db and php containers
-docker-compose up db php
+run_dev_backend
 ```
