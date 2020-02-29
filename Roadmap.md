@@ -1,9 +1,9 @@
 ## API
-- [ ] Authentication
+- [x] Authentication
   - [ ] *name of auth framework, probably Socialite*
-- [ ] Registration
-  - [ ] Sign up
-  - [ ] Validation
+- [x] Registration
+  - [x] Sign up
+  - [x] Validation
 - [ ] User Settings
 - [ ] Classrooms
   - [ ] Classroom CRUD
@@ -11,7 +11,7 @@
   - [ ] Student CRUD
     - [ ] Student Progress Page
 - [ ] Logging
-  - [ ] Design logging spec
+  - [x] Design logging spec
   - [ ] Logging callbacks
     - [ ] Periodic callbacks update same row
 - [ ] Achievements
@@ -58,8 +58,8 @@
 ### Game Components
 - [ ] Game (`@/components/Gidget/Game`)
   - [x] Step Handling
-  - [ ] Error Handling
-  - [ ] Success Handling
+  - [x] Error Handling
+  - [x] Success Handling
   - [x] Reference Reassignment on State Restoration
   - [ ] Prettify
   - [ ] Tutorial
@@ -70,8 +70,7 @@
   - [x] Display Object Sprite
   - [x] Overhead Label
   - [x] Scale
-  - [ ] Animations
-  - [ ] Facial Expressions
+  - [x] Animations
 - [ ] Tile (`@/components/Gidget/Tile.vue`)
   - [x] Display Tile Sprite
   - [ ] Tile Selection
