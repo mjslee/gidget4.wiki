@@ -152,6 +152,7 @@ The `progress` table contains progress of a user's level completion.
 | Field             | Type        | Options      | Description                              |
 | -                 | -           | -            | -                                        |
 | id                | `BIGINT`    | PK, AI       | Incrementing identifier.                 |
+| string_id         | `VARCHAR`   | NULLABLE     | Random string for guest players.         |
 | user_id           | `BIGINT`    | FK, NULLABLE | References `users.id`.                   |
 | level_id          | `BIGINT`    | FK, NULLABLE | References `levels.id`.                  |
 | load_count        | `INT`       |              | Count of times level was loaded.         |
